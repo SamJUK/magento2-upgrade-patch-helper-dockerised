@@ -6,7 +6,7 @@ ARG PHP_IMAGE=php:${PHP_VERSION}-cli-alpine
 ARG PATCH_HELPER_REPO=https://github.com/convenient/convenient-magento2-upgrade-patch-helper.git
 ARG PATCH_HELPER_REF=26304333518b46e36577e920f7d7294098038ae9
 
-FROM composer:2.11.2@sha256:0c8e663f14c94d07b3c45b175c51f5a14718508f21fe4dd7e54f09488dd0ed71 AS composer
+FROM composer:2.11.3@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
 
 FROM ${PHP_IMAGE} AS build
 COPY --from=composer /usr/bin/composer /usr/bin/composer

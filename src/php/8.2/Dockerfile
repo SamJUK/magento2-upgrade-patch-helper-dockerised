@@ -1,1 +1,1 @@
-FROM php:8.2.35-cli-alpine@sha256:95ca190829adff6ca54122aa866c5e9d6165fa0e68f92f6ef777dba180ee8b69
+FROM php:8.2.36-cli-alpine@sha256:7745c060cd8a6167a2d90b164b4de133c6e83b9e12398d94a63f2fe40b5ea62b
